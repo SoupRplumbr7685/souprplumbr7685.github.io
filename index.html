@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kacpers nettside</title>
+  <link rel="stylesheet" href="./CSS/index.css">
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Kacpers Nettside</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Åpne meny">☰</button>
+      <nav id="siteNav" class="site-nav" role="navigation">
+        <ul>
+          <li><a href="om-meg.html">Om meg</a></li>
+          <li><a href="bilder.html">Bilder</a></li>
+          <li><a href="prosjekter-tema.html">Prosjekter</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="favorittting.html">favorittting</a></li> <!-- Nytt navigasjonsfelt -->
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Heisann!</h1>
+      <div class="hero-textbox">
+        <p>Denne hjemmesiden er Kacper Edward Ptak sin nettside. Han er 16 år og studerer på Sam eyde VGS, på linja IKT og medieproduksjon</p>
+      </div>
+      <a class="button" href="prosjekter-tema.html">Til mine prosjekter</a>
+    </section>
+
+    <section id="prosjekter" class="project-feature small">
+      <div class="project-inner small">
+        <img src="bilder/logo.png" alt="Prosjektlogo" class="project-logo small">
+        <h2>En logo som jeg lagde i det siste:</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small">
+      <p>Laget av <i>Kacper Ptak</i> © <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
